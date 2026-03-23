@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a14; /* Slightly warmer/organic dark background */
+    color: #e0e0d0;
+    font-family: 'Courier New', Courier, monospace;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#canvas-container {
+    box-shadow: 0 0 50px rgba(180, 160, 100, 0.1);
+    border: 1px solid rgba(255, 255, 200, 0.05);
+}
+
+#ui-overlay {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(20, 20, 10, 0.7);
+    padding: 15px;
+    border-left: 4px solid #b4a064;
+    pointer-events: none;
+    max-width: 350px;
+}
+
+h1 {
+    font-size: 1.2rem;
+    margin: 0 0 10px 0;
+    letter-spacing: 2px;
+    color: #b4a064; /* Gold/Bronze accent */
+}
+
+p {
+    font-size: 0.8rem;
+    margin: 5px 0;
+    line-height: 1.4;
+    opacity: 0.8;
+}
+
+.hint {
+    margin-top: 15px;
+    font-size: 0.7rem;
+    color: #d2a04b;
+    text-transform: uppercase;
+    font-weight: bold;
+}
